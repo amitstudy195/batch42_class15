@@ -1,0 +1,8 @@
+npm install -g ts-node typescript 
+npm install @types/node
+npx tsc --init
+npx ts-node main.ts
+
+
+
+https://www.guvi.in/mlp/zen-class-refer-earn?utm_source=Customer%20Referral&utm_medium=Offer%20Page&utm_campaign=Refer-Earn&utm_content=sharewithfriends_mentor_referral
